@@ -6,7 +6,7 @@ const defaultConfig: ConstructorArgs = {
   },
   defaultstyles: true,
   geolocate: false,
-  identifier: "Postcoder Integrator",
+  identifier: "",
 };
 
 const initialData: LibraryProperties = {

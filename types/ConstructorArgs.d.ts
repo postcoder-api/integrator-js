@@ -55,9 +55,9 @@ type ConstructorArgs = {
   /**
    * Provide an identifier that will be recorded against the record of this search in the Postcoder dashboard.
    * This is useful for tracking the source of searches if you have multiple implementations of Postcoder.
-   * @default "Postcoder Integrator"
+   * @default ""
    */
-  identifier: string;
+  identifier?: string;
   /**
    * Provide a string to overwrite the default message displayed when no addresses are found.
    */

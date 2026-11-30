@@ -35,6 +35,7 @@ const postcoder = new PostcoderAddressAutocomplete(options);
   document.addEventListener("DOMContentLoaded", function () {
     const postcoder = new PostcoderAddressAutocomplete({
       apikey: "YOUR_API_KEY",
+      identifier: "My address form",
       country: "#country",
       searchinput: "#search_input",
       outputfields: {

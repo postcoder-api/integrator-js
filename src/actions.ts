@@ -146,7 +146,7 @@ export function retrieve(
     "&lines=" +
     this.data.addresslines +
     "&identifier=" +
-    encodeURIComponent(this.data.config.identifier) +
+    encodeURIComponent(this.data.config.identifier ?? "") +
     "&exclude=" +
     excludeFields.call(this);
 
